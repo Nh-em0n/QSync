@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">QSync</string>
+    <string name="login_title">Connect to GitHub</string>
+    <string name="login_subtitle">Enter your GitHub username and a Personal Access Token (PAT) with repo permissions. Your token is stored encrypted on this device.</string>
+    <string name="hint_username">GitHub username</string>
+    <string name="hint_token">Personal Access Token (PAT)</string>
+    <string name="btn_login">Sign in</string>
+    <string name="btn_create_repo">Create new repo</string>
+    <string name="btn_use_repo">Use selected repo</string>
+    <string name="btn_scan">Scan device</string>
+    <string name="btn_sync">Sync selected</string>
+    <string name="btn_logout">Log out</string>
+    <string name="btn_change_repo">Change repo</string>
+    <string name="no_files">No files found. Tap "Scan device" after granting permission.</string>
+    <string name="select_repo_title">Choose a repository</string>
+    <string name="repo_hint">New repository name</string>
+    <string name="private_repo">Private repository</string>
+    <string name="sync_info">New pictures go to main/Pictures, documents to main/Documents. Videos, audio, and files larger than 10 MB are not selected by default.</string>
+</resources>
